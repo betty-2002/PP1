@@ -1,0 +1,415 @@
+/* ========== BODY ========== */
+body {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main, .catalogue, .panier, .formulaire, .banniere, .commande-succes, .profil, .recap {
+    flex: 1;
+}
+
+/* ========== HEADER ========== */
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 0 24px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.headerchild {
+    display: flex;
+    align-items: center;
+}
+
+.headerchild .inp {
+    background-color: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0 12px;
+    height: 38px;
+    width: 400px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+}
+
+.headerchild .inp:focus {
+    border-color: #185FA5;
+}
+
+.headerchild img {
+    height: 50px;
+    transition: opacity 0.2s;
+}
+
+.headerchild img:hover {
+    opacity: 0.7;
+}
+
+.headerchild button {
+    background-color: #185FA5;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    height: 38px;
+}
+
+.headerchild button:hover {
+    background-color: #0c447c;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #888;
+    margin-top: 40px;
+}
+
+/* ========== INDEX ========== */
+.banniere {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.banniere h1 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.banniere p {
+    font-size: 16px;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+/* ========== BOUTONS ========== */
+.btn {
+    display: inline-block;
+    background-color: #185FA5;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: #0c447c;
+}
+
+.btn-vide {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #185FA5;
+    border: 1px solid #185FA5;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    margin-right: 12px;
+}
+
+.btn-vide:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-supprimer {
+    color: #cc0000;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.btn-supprimer:hover {
+    text-decoration: underline;
+}
+
+/* ========== CATALOGUE ========== */
+.catalogue {
+    padding: 30px 40px;
+}
+
+.catalogue h2 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 24px;
+}
+
+.produits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.carte {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.carte img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.carte-info {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.carte-info h3 {
+    font-size: 14px;
+    color: #222;
+}
+
+.carte-info p {
+    font-size: 12px;
+    color: #888;
+}
+
+.carte-info .prix {
+    font-size: 16px;
+    font-weight: 700;
+    color: #185FA5;
+}
+
+.carte-info .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background-color: #185FA5;
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+.carte-info .btn:hover {
+    background-color: #0c447c;
+}
+
+/* ========== FORMULAIRE ========== */
+.formulaire {
+    width: 400px;
+    margin: 50px auto;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.formulaire h2 {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.formulaire p {
+    margin-bottom: 16px;
+}
+
+.formulaire label {
+    display: block;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.formulaire input[type="text"],
+.formulaire input[type="email"],
+.formulaire input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.formulaire input:focus {
+    border-color: #185FA5;
+}
+
+.formulaire small {
+    font-size: 11px;
+    color: #aaa;
+}
+
+.formulaire input[type="submit"] {
+    width: 100%;
+    cursor: pointer;
+    background-color: #185FA5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.formulaire input[type="submit"]:hover {
+    background-color: #0c447c;
+}
+
+.erreur {
+    background: #fff0f0;
+    border: 1px solid #ffcccc;
+    color: #cc0000;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+/* ========== PANIER ========== */
+.panier {
+    padding: 30px 40px;
+}
+
+.panier h2 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 24px;
+}
+
+.table-panier {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+}
+
+.table-panier th {
+    background-color: #185FA5;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.table-panier td {
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+    color: #333;
+}
+
+.panier-total {
+    text-align: right;
+    font-size: 18px;
+    color: #222;
+}
+
+.panier-total .btn {
+    margin-top: 12px;
+    display: inline-block;
+}
+
+#message-ajout {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background-color: #185FA5;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    z-index: 999;
+}
+
+/* ========== COMMANDE ========== */
+.commande-succes {
+    padding: 30px 40px;
+}
+
+.commande-succes h2 {
+    font-size: 24px;
+    color: #185FA5;
+    margin-bottom: 12px;
+}
+
+.commande-succes p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 24px;
+}
+
+.commande-actions {
+    margin-top: 24px;
+    text-align: right;
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+/* ========== PROFIL ========== */
+.profil {
+    padding: 30px 40px;
+}
+
+.profil-info {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.profil-info h2 {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 16px;
+}
+
+.profil-info p {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.profil-commandes h2 {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 16px;
+}
+
+.commande-bloc {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.commande-bloc p {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.profil-actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+}
